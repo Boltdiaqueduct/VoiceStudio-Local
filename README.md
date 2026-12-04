@@ -35,3 +35,4 @@ All inference runs on your hardware. No login, no sign-up, no API key, ever.
 ## License & attribution
 
 Same license as upstream. Original VoiceStudio by [@debpalash](https://github.com/debpalash/VoiceStudio). Unofficial fork — not affiliated with the upstream author or ElevenLabs.
+ 
